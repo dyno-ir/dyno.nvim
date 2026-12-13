@@ -1,0 +1,43 @@
+{
+  "$schema": "https://tree-sitter.github.io/tree-sitter/assets/schemas/config.schema.json",
+  "grammars": [
+    {
+      "name": "dyno",
+      "camelcase": "Dyno",
+      "title": "Dyno",
+      "scope": "source.dyno",
+      "file-types": [
+        "dyno",
+        "dyir",
+        "dysl"
+      ],
+      "injection-regex": "^dyno$",
+      "class-name": "TreeSitterDyno"
+    }
+  ],
+  "metadata": {
+    "version": "0.1.0",
+    "license": "Apache 2.0",
+    "description": "Dyno grammar for tree-sitter",
+    "authors": [
+      {
+        "name": "dyno-ir",
+        "url": ""
+      }
+    ],
+    "links": {
+      "repository": "https://github.com/dyno-ir/dyno.nvim",
+      "funding": ""
+    }
+  },
+  "bindings": {
+    "c": true,
+    "go": false,
+    "java": false,
+    "node": false,
+    "python": false,
+    "rust": false,
+    "swift": false,
+    "zig": false
+  }
+}

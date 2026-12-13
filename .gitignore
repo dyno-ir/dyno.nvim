@@ -7,6 +7,13 @@
 !.clang-format
 !README.md
 !LICENSE.txt
+!/.gitattributes
+
+!/bindings
+!/grammar.js
+!/Makefile
+!/package.json
+!/tree-sitter.json
 
 *~
 .DS_store
