@@ -12,7 +12,9 @@
         "dysl"
       ],
       "injection-regex": "^dyno$",
-      "class-name": "TreeSitterDyno"
+      "class-name": "TreeSitterDyno",
+      "highlights": "queries/dyno/highlights.scm",
+      "injections": "queries/dyno/injections.scm"
     }
   ],
   "metadata": {
